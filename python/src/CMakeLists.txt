@@ -4,8 +4,8 @@ set(PYTHON_MODULE_PATH "${CMAKE_INSTALL_LIBDIR}" CACHE PATH "Indexer python modu
 
 if(PYTHON_MODULE)
         find_package(Eigen3 NO_MODULE)
-        if(${Eigen3_FOUND} AND Eigen3_VERSION VERSION_LESS 3)
-                message(FATAL_ERROR "Eigen3 ${Eigen3_VERSION} found, 3 or newer is required.")
+        if(${Eigen3_FOUND} AND Eigen3_VERSION VERSION_LESS 3.4)
+                message(FATAL_ERROR "Eigen3 ${Eigen3_VERSION} found, 3.4 or newer is required.")
         endif()
         if(NOT ${Eigen3_FOUND})
                 message(FATAL_ERROR
